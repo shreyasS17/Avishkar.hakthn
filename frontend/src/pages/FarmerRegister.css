@@ -1,0 +1,101 @@
+
+.farmer-register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+}
+
+.farmer-register-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.10);
+  text-align: center;
+}
+
+.register-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background: #218838;
+  border-radius: 50%;
+}
+
+.farmer-register-card h1 {
+  color: #185c2b;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.farmer-register-card p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.register-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 15px;
+  margin-bottom: 16px;
+  border: 1px solid #d8e3d8;
+  border-radius: 9px;
+  color: #218838;
+  background: #fafdfa;
+}
+
+.register-input:focus-within {
+  border-color: #218838;
+  box-shadow: 0 0 0 3px rgba(33, 136, 56, 0.10);
+}
+
+.register-input input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+}
+
+.register-input input::placeholder {
+  color: #999;
+}
+
+.register-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 9px;
+  background: #218838;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-button:hover {
+  background: #176b2b;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 500px) {
+  .farmer-register-card {
+    padding: 25px 18px;
+  }
+
+  .farmer-register-card h1 {
+    font-size: 23px;
+  }
+}
